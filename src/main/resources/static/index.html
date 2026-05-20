@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Football Catalog</title>
+    <!-- <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"> -->
+    <link rel="stylesheet" href="style.css">
+    <script src="js/main.js"></script>
+</head>
+<body>
+    <header>
+        <h1 onclick="loadDashboard()" style="cursor: pointer;" title="Wróć do Dashboardu">Football Catalog</h1>
+        <p>Baza danych lig, klubów i piłkarzy</p>
+    </header>
+
+    <div class="container">
+
+        <div class="nav">
+            <button id="nav-ligi" class="btn-ligi" onclick="loadTab('ligi')">Ligi</button>
+            <button id="nav-kluby" class="btn-kluby" onclick="loadTab('kluby')">Kluby</button>
+            <button id="nav-zawodnicy" class="btn-zawodnicy" onclick="loadTab('zawodnicy')">Zawodnicy</button>
+        </div>
+
+        <div class="content">
+            <p class="no-content">Wybierz opcję z menu powyżej</p>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <p>2025 Football Catalog. </p>
+            <p>Projekt zaliczeniowy stworzony przy użyciu: <strong>Java Spring Boot</strong> & <strong>JavaScript</strong>.</p>
+            <p>Autor: Mateusz Trębacz</p>
+        </div>
+    </footer>
+
+    <div id="modal-form" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            <h2 id="modal-title">Dodaj nowy wpis</h2>
+
+            <form id="dynamic-form" onsubmit="saveRecord(event)">
+                <div id="form-fields"></div>
+                <button type="submit" class="btn-save">Zapisz</button>
+            </form>
+        </div>
+    </div>
+
+</body>
+</html>
